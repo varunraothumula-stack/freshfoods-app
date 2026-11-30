@@ -1,0 +1,373 @@
+[
+  {
+    "id": "NF-ORD-956194",
+    "customerName": "Aarav Deshmukh",
+    "customerPhone": "9823456789",
+    "deliveryAddress": "Flat 402, Shivneri Residency, Baner Road",
+    "items": [
+      {
+        "id": "nf-202",
+        "name": "Shimla Royal Delicious Apples",
+        "price": 160,
+        "unit": "kg",
+        "qty": 1
+      }
+    ],
+    "totalAmount": 0,
+    "paymentMethod": "Cash on Delivery",
+    "status": "Confirmed - Farmers Preparing Harvest",
+    "createdAt": "2026-11-23T11:42:13.939Z"
+  },
+  {
+    "id": "NF-ORD-272109",
+    "customerName": "Sneha Kulkarni",
+    "customerPhone": "9823098765",
+    "deliveryAddress": "House 45, Prabhat Road, Lane 4",
+    "villageCity": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411004",
+    "deliverySlot": "Morning (7:00 AM - 10:00 AM)",
+    "paymentMethod": "Cash on Delivery (Simulated)",
+    "items": [
+      {
+        "id": "nf-201",
+        "name": "Farm-Fresh Desi Tomatoes",
+        "category": "Vegetables",
+        "price": 40,
+        "unit": "kg",
+        "qty": 3,
+        "farmer": "Rajesh Kisan Sharma",
+        "farmLocation": "Green Valley Bio Farms, Manchar, Pune, Maharashtra",
+        "itemTotal": 120
+      },
+      {
+        "id": "nf-202",
+        "name": "Shimla Royal Delicious Apples",
+        "category": "Fruits",
+        "price": 160,
+        "unit": "kg",
+        "qty": 2,
+        "farmer": "Anil & Priya Verma",
+        "farmLocation": "Himalayan Apple Valley, Kotgarh, Shimla, Himachal Pradesh",
+        "itemTotal": 320
+      }
+    ],
+    "subtotal": 440,
+    "deliveryCharge": 40,
+    "totalAmount": 480,
+    "status": "Delivered",
+    "createdAt": "2026-11-23T11:38:42.477Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "time": "2026-11-23T11:38:42.477Z"
+      },
+      {
+        "status": "Accepted",
+        "time": "2026-11-23T11:38:42.501Z"
+      },
+      {
+        "status": "Packed",
+        "time": "2026-11-23T11:38:42.512Z"
+      },
+      {
+        "status": "Shipped",
+        "time": "2026-11-23T11:38:42.522Z"
+      },
+      {
+        "status": "Delivered",
+        "time": "2026-11-23T11:38:42.531Z"
+      }
+    ]
+  },
+  {
+    "id": "NF-ORD-315502",
+    "customerName": "Sneha Kulkarni",
+    "customerPhone": "9823098765",
+    "deliveryAddress": "House 45, Prabhat Road, Lane 4",
+    "villageCity": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411004",
+    "deliverySlot": "Morning (7:00 AM - 10:00 AM)",
+    "paymentMethod": "Cash on Delivery (Simulated)",
+    "items": [
+      {
+        "id": "nf-201",
+        "name": "Farm-Fresh Desi Tomatoes",
+        "category": "Vegetables",
+        "price": 40,
+        "unit": "kg",
+        "qty": 3,
+        "farmer": "Rajesh Kisan Sharma",
+        "farmLocation": "Green Valley Bio Farms, Manchar, Pune, Maharashtra",
+        "itemTotal": 120
+      },
+      {
+        "id": "nf-202",
+        "name": "Shimla Royal Delicious Apples",
+        "category": "Fruits",
+        "price": 160,
+        "unit": "kg",
+        "qty": 2,
+        "farmer": "Anil & Priya Verma",
+        "farmLocation": "Himalayan Apple Valley, Kotgarh, Shimla, Himachal Pradesh",
+        "itemTotal": 320
+      }
+    ],
+    "subtotal": 440,
+    "deliveryCharge": 40,
+    "totalAmount": 480,
+    "status": "Delivered",
+    "createdAt": "2026-11-23T11:37:42.048Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "time": "2026-11-23T11:37:42.049Z"
+      },
+      {
+        "status": "Accepted",
+        "time": "2026-11-23T11:37:42.060Z"
+      },
+      {
+        "status": "Packed",
+        "time": "2026-11-23T11:37:42.070Z"
+      },
+      {
+        "status": "Shipped",
+        "time": "2026-11-23T11:37:42.076Z"
+      },
+      {
+        "status": "Delivered",
+        "time": "2026-11-23T11:37:42.083Z"
+      }
+    ]
+  },
+  {
+    "id": "NF-ORD-114326",
+    "customerName": "Sneha Kulkarni",
+    "customerPhone": "9823098765",
+    "deliveryAddress": "House 45, Prabhat Road, Lane 4",
+    "villageCity": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411004",
+    "deliverySlot": "Morning (7:00 AM - 10:00 AM)",
+    "paymentMethod": "Cash on Delivery (Simulated)",
+    "items": [
+      {
+        "id": "nf-201",
+        "name": "Farm-Fresh Desi Tomatoes",
+        "category": "Vegetables",
+        "price": 40,
+        "unit": "kg",
+        "qty": 3,
+        "farmer": "Rajesh Kisan Sharma",
+        "farmLocation": "Green Valley Bio Farms, Manchar, Pune, Maharashtra",
+        "itemTotal": 120
+      },
+      {
+        "id": "nf-202",
+        "name": "Shimla Royal Delicious Apples",
+        "category": "Fruits",
+        "price": 160,
+        "unit": "kg",
+        "qty": 2,
+        "farmer": "Anil & Priya Verma",
+        "farmLocation": "Himalayan Apple Valley, Kotgarh, Shimla, Himachal Pradesh",
+        "itemTotal": 320
+      }
+    ],
+    "subtotal": 440,
+    "deliveryCharge": 40,
+    "totalAmount": 480,
+    "status": "Delivered",
+    "createdAt": "2026-11-23T11:36:47.188Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "time": "2026-11-23T11:36:47.188Z"
+      },
+      {
+        "status": "Accepted",
+        "time": "2026-11-23T11:36:47.210Z"
+      },
+      {
+        "status": "Packed",
+        "time": "2026-11-23T11:36:47.221Z"
+      },
+      {
+        "status": "Shipped",
+        "time": "2026-11-23T11:36:47.230Z"
+      },
+      {
+        "status": "Delivered",
+        "time": "2026-11-23T11:36:47.239Z"
+      }
+    ]
+  },
+  {
+    "id": "NF-ORD-533792",
+    "customerName": "Sneha Kulkarni",
+    "customerPhone": "9823098765",
+    "deliveryAddress": "House 45, Prabhat Road, Lane 4",
+    "villageCity": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411004",
+    "deliverySlot": "Morning (7:00 AM - 10:00 AM)",
+    "paymentMethod": "Cash on Delivery (Simulated)",
+    "items": [
+      {
+        "id": "nf-201",
+        "name": "Farm-Fresh Desi Tomatoes",
+        "category": "Vegetables",
+        "price": 40,
+        "unit": "kg",
+        "qty": 3,
+        "farmer": "Rajesh Kisan Sharma",
+        "farmLocation": "Green Valley Bio Farms, Manchar, Pune, Maharashtra",
+        "itemTotal": 120
+      },
+      {
+        "id": "nf-202",
+        "name": "Shimla Royal Delicious Apples",
+        "category": "Fruits",
+        "price": 160,
+        "unit": "kg",
+        "qty": 2,
+        "farmer": "Anil & Priya Verma",
+        "farmLocation": "Himalayan Apple Valley, Kotgarh, Shimla, Himachal Pradesh",
+        "itemTotal": 320
+      }
+    ],
+    "subtotal": 440,
+    "deliveryCharge": 40,
+    "totalAmount": 480,
+    "status": "Delivered",
+    "createdAt": "2026-11-23T11:36:04.893Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "time": "2026-11-23T11:36:04.893Z"
+      },
+      {
+        "status": "Accepted",
+        "time": "2026-11-23T11:36:04.914Z"
+      },
+      {
+        "status": "Packed",
+        "time": "2026-11-23T11:36:04.924Z"
+      },
+      {
+        "status": "Shipped",
+        "time": "2026-11-23T11:36:04.933Z"
+      },
+      {
+        "status": "Delivered",
+        "time": "2026-11-23T11:36:04.941Z"
+      }
+    ]
+  },
+  {
+    "id": "NF-ORD-882145",
+    "customerName": "Aarav Deshmukh",
+    "customerPhone": "+91 98234 56789",
+    "deliveryAddress": "Flat 402, Shivneri Residency, Baner Road",
+    "villageCity": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411045",
+    "deliverySlot": "Morning (7:00 AM - 10:00 AM)",
+    "items": [
+      {
+        "id": "nf-201",
+        "name": "Farm-Fresh Desi Tomatoes",
+        "price": 40,
+        "unit": "kg",
+        "qty": 3,
+        "farmer": "Rajesh Kisan Sharma",
+        "farmLocation": "Manchar, Pune, Maharashtra"
+      },
+      {
+        "id": "nf-203",
+        "name": "Tender Palak (Baby Spinach)",
+        "price": 30,
+        "unit": "bunch",
+        "qty": 2,
+        "farmer": "Kavita Deshmukh",
+        "farmLocation": "Nashik, Maharashtra"
+      }
+    ],
+    "subtotal": 180,
+    "deliveryCharge": 40,
+    "totalAmount": 220,
+    "paymentMethod": "Cash on Delivery",
+    "status": "Accepted",
+    "createdAt": "2026-11-23T10:15:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "time": "2026-11-23T10:15:00.000Z"
+      },
+      {
+        "status": "Accepted",
+        "time": "2026-11-23T10:45:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "NF-ORD-773920",
+    "customerName": "Pooja Kulkarni",
+    "customerPhone": "+91 94220 88123",
+    "deliveryAddress": "Bungalow 12, Sahakar Nagar",
+    "villageCity": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411009",
+    "deliverySlot": "Evening (5:00 PM - 8:00 PM)",
+    "items": [
+      {
+        "id": "nf-204",
+        "name": "Ratnagiri Alphonso Mangoes",
+        "price": 450,
+        "unit": "dozen",
+        "qty": 1,
+        "farmer": "Ganesh Kadam",
+        "farmLocation": "Ratnagiri, Maharashtra"
+      },
+      {
+        "id": "nf-208",
+        "name": "Mahabaleshwar Sweet Strawberries",
+        "price": 140,
+        "unit": "box",
+        "qty": 2,
+        "farmer": "Baburao Bhilare",
+        "farmLocation": "Satara, Maharashtra"
+      }
+    ],
+    "subtotal": 730,
+    "deliveryCharge": 0,
+    "totalAmount": 730,
+    "paymentMethod": "Cash on Delivery",
+    "status": "Delivered",
+    "createdAt": "2026-11-22T14:30:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "time": "2026-11-22T14:30:00.000Z"
+      },
+      {
+        "status": "Accepted",
+        "time": "2026-11-22T15:00:00.000Z"
+      },
+      {
+        "status": "Packed",
+        "time": "2026-11-22T17:00:00.000Z"
+      },
+      {
+        "status": "Shipped",
+        "time": "2026-11-23T08:00:00.000Z"
+      },
+      {
+        "status": "Delivered",
+        "time": "2026-11-23T11:20:00.000Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "apiConfig": {
+    "enabled": false,
+    "endpoint": "",
+    "apiKey": "",
+    "notice": "External Agmarknet / APMC Mandi API endpoint can be configured here. When unconfigured, verified indicative benchmark prices are displayed."
+  },
+  "isLiveApi": false,
+  "lastUpdated": "Today (APMC Daily Trading Session Benchmark)",
+  "dataSource": "APMC Mandi Intelligence Benchmark (Sample Indicative Data)",
+  "disclaimer": "⚠️ Indicative Mandi Benchmark: These reference market prices represent sample wholesale modal rates recorded across major Indian APMCs. They are provided as an indicative benchmark to help farmers compare and price their chemical-free produce with fair margins.",
+  "items": [
+    {
+      "name": "Tomatoes (Tamatar)",
+      "category": "Vegetables",
+      "market": "Gultekdi APMC Mandi, Pune",
+      "variety": "Hybrid / Desi Red",
+      "minPrice": 22.0,
+      "maxPrice": 32.0,
+      "modalPrice": 28.0,
+      "unit": "kg",
+      "source": "APMC Pune Daily Bulletin",
+      "updated": "Today 08:30 AM"
+    },
+    {
+      "name": "Onions (Pyaaz)",
+      "category": "Vegetables",
+      "market": "Lasalgaon Mandi, Nashik",
+      "variety": "Nashik Red Medium",
+      "minPrice": 18.0,
+      "maxPrice": 26.0,
+      "modalPrice": 22.5,
+      "unit": "kg",
+      "source": "Lasalgaon APMC Daily Auction",
+      "updated": "Today 09:00 AM"
+    },
+    {
+      "name": "Baby Spinach (Palak)",
+      "category": "Vegetables",
+      "market": "Vashi APMC Market, Navi Mumbai",
+      "variety": "Local Green Leaf",
+      "minPrice": 15.0,
+      "maxPrice": 24.0,
+      "modalPrice": 20.0,
+      "unit": "kg",
+      "source": "Vashi Greens Wholesale Yard",
+      "updated": "Today 07:45 AM"
+    },
+    {
+      "name": "Green Peas (Matar)",
+      "category": "Vegetables",
+      "market": "Azadpur Mandi, Delhi",
+      "variety": "Desi Sweet Pods",
+      "minPrice": 45.0,
+      "maxPrice": 58.0,
+      "modalPrice": 52.0,
+      "unit": "kg",
+      "source": "Azadpur APMC Morning Market",
+      "updated": "Today 07:15 AM"
+    },
+    {
+      "name": "Cauliflower (Gobi)",
+      "category": "Vegetables",
+      "market": "Gaddiannaram Mandi, Hyderabad",
+      "variety": "White Snowball",
+      "minPrice": 20.0,
+      "maxPrice": 32.0,
+      "modalPrice": 26.0,
+      "unit": "kg",
+      "source": "APMC Hyderabad Bulletin",
+      "updated": "Today 08:00 AM"
+    },
+    {
+      "name": "Carrots (Gajar)",
+      "category": "Vegetables",
+      "market": "Koyambedu Wholesale Market, Chennai",
+      "variety": "Ooty Orange Salad",
+      "minPrice": 32.0,
+      "maxPrice": 44.0,
+      "modalPrice": 38.0,
+      "unit": "kg",
+      "source": "Koyambedu Market Committee",
+      "updated": "Today 08:15 AM"
+    },
+    {
+      "name": "Alphonso Mangoes (Hapus)",
+      "category": "Fruits",
+      "market": "APMC Wholesale Yard, Vashi, Mumbai",
+      "variety": "Ratnagiri Grade A",
+      "minPrice": 300.0,
+      "maxPrice": 400.0,
+      "modalPrice": 350.0,
+      "unit": "dozen",
+      "source": "Vashi Fruit Market Association",
+      "updated": "Today 09:30 AM"
+    },
+    {
+      "name": "Royal Delicious Apples",
+      "category": "Fruits",
+      "market": "Fruit Mandi Parwanoo / Shimla",
+      "variety": "Shimla Grade 1",
+      "minPrice": 90.0,
+      "maxPrice": 130.0,
+      "modalPrice": 110.0,
+      "unit": "kg",
+      "source": "Himachal Apple Growers Association",
+      "updated": "Today 09:15 AM"
+    },
+    {
+      "name": "Fresh Oranges (Santra)",
+      "category": "Fruits",
+      "market": "Kalamna Market, Nagpur",
+      "variety": "Nagpur Mandarin",
+      "minPrice": 45.0,
+      "maxPrice": 68.0,
+      "modalPrice": 55.0,
+      "unit": "kg",
+      "source": "Nagpur APMC Citrus Exchange",
+      "updated": "Today 08:45 AM"
+    },
+    {
+      "name": "Robusta Bananas (Kela)",
+      "category": "Fruits",
+      "market": "Binny Mill Mandi, Bengaluru",
+      "variety": "Cavendish / Robusta Green",
+      "minPrice": 28.0,
+      "maxPrice": 42.0,
+      "modalPrice": 35.0,
+      "unit": "dozen",
+      "source": "Karnataka State Agri Marketing Board",
+      "updated": "Today 07:30 AM"
+    }
+  ]
+}

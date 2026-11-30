@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRESHFOOD - From Local Farms to Your Doorstep</title>
+  <meta name="description" content="FRESHFOOD is an Indian AgriTech marketplace connecting local farmers directly with customers for fresh fruits and vegetables without middlemen.">
+  <meta name="theme-color" content="#1b4332">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FRESHFOOD">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232d6a4f' d='M16 2C8 2 3 9 3 17c0 7 5 13 13 13s13-6 13-13c0-8-5-15-13-15zm-1 25.8C8.5 27.2 5 22.4 5 17c0-6 3.5-12 10-12.8v22.8z'/%3E%3Cpath fill='%2352b788' d='M16 4.2C22.5 5 26 11 26 17c0 5.4-3.5 10.2-10 10.8V4.2z'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23d8f3dc'/%3E%3C/svg%3E">
+</head>
+<body class="auth-pending">
+
+  <!-- ========================================================================= -->
+  <!-- LOGIN-FIRST WELCOME & AUTHENTICATION LANDING VIEW                         -->
+  <!-- ========================================================================= -->
+  <section class="auth-landing-view" id="authLandingView">
+    <div class="auth-landing-overlay"></div>
+    <div class="auth-landing-container">
+      <!-- Top Bar with Brand & Language Selector -->
+      <div class="auth-topbar">
+        <div class="auth-brand-pill">
+          <svg class="logo-leaf-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+            <path d="M18 3C9 3 4 10 4 19C4 27 10 33 18 33C26 33 32 27 32 19C32 10 27 3 18 3Z" fill="#1b4332"/>
+            <path d="M18 5C24.5 5.8 29.5 11.5 29.5 19C29.5 25.2 24.5 30.5 18 31V5Z" fill="#52b788"/>
+            <path d="M18 10C18 10 13 16 13 22C13 25.3 15.2 28 18 28C20.8 28 23 25.3 23 22C23 16 18 10 18 10Z" fill="#d8f3dc"/>
+            <circle cx="18" cy="18" r="2.5" fill="#fcfbfa"/>
+          </svg>
+          <span class="auth-brand-text">FRESH<span class="brand-accent">FOOD</span></span>
+        </div>
+
+        <div class="lang-selector-wrap auth-lang-wrap">
+          <span class="lang-icon">🌐</span>
+          <select id="welcomeLangSelector" class="lang-dropdown" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="hi">हिंदी (Hindi)</option>
+            <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="mr">मराठी (Marathi)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Hero Welcome Heading -->
+      <div class="auth-welcome-header" id="authRoleChooserHeader">
+        <span class="auth-eyebrow" data-i18n="heroTag">🌿 100% Direct From Soil to Table</span>
+        <h1 class="auth-main-title" data-i18n="roleWelcomeHeading">Welcome to FRESHFOOD</h1>
+        <p class="auth-main-sub" data-i18n="roleWelcomeSub">From Local Farms to Your Doorstep</p>
+        <h2 class="auth-question" data-i18n="roleWelcomeQuestion">How would you like to continue?</h2>
+      </div>
+
+      <!-- Step 1: 2 Balanced Role Cards (Farmer, Buyer) -->
+      <div class="auth-role-grid" id="authRoleGrid">
+        <!-- Farmer Card -->
+        <div class="auth-role-card" data-role="Farmer" id="chooseRoleFarmerBtn" tabindex="0">
+          <div class="auth-role-banner farmer-banner">
+            <span class="auth-role-emoji">👨‍🌾</span>
+          </div>
+          <div class="auth-role-body">
+            <h3 data-i18n="authFarmerCardTitle">Farmer (किसान)</h3>
+            <p data-i18n="roleFarmerDesc">List your fresh harvest, manage stock, check live weather, view APMC mandi rates, and accept direct customer orders.</p>
+            <button type="button" class="btn btn-primary btn-block" data-i18n="authContinueFarmer">Continue as Farmer →</button>
+          </div>
+        </div>
+
+        <!-- Buyer Card -->
+        <div class="auth-role-card" data-role="Buyer" id="chooseRoleBuyerBtn" tabindex="0">
+          <div class="auth-role-banner buyer-banner">
+            <span class="auth-role-emoji">🛒</span>
+          </div>
+          <div class="auth-role-body">
+            <h3 data-i18n="authBuyerCardTitle">Buyer (ग्राहक)</h3>
+            <p data-i18n="roleBuyerDesc">Discover fresh, seasonal fruits and vegetables directly from local growers at affordable prices without middlemen.</p>
+            <button type="button" class="btn btn-primary btn-block" data-i18n="authContinueBuyer">Continue as Buyer →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Login / Register Panel -->
+      <div class="auth-form-panel" id="authFormPanel" style="display: none;">
+        <div class="auth-panel-header">
+          <button type="button" class="btn-back-roles" id="backToRolesBtn">← <span data-i18n="authBackToRoles">Back to Welcome</span></button>
+          <span class="auth-selected-role-badge" id="authSelectedRoleBadge">Buyer</span>
+        </div>
+
+        <h3 class="auth-panel-heading" id="authPanelHeading">Buyer Authentication</h3>
+
+        <!-- Login / Register Mode Tabs -->
+        <div class="auth-mode-tabs" id="authModeTabs">
+          <button type="button" class="auth-tab-btn active" id="authTabLogin" data-i18n="authTabLogin">Sign In</button>
+          <button type="button" class="auth-tab-btn" id="authTabRegister" data-i18n="authTabRegister">Create Account</button>
+        </div>
+
+        <!-- Inline Auth Feedback Box -->
+        <div class="auth-alert-box" id="authAlertBox" style="display: none;"></div>
+
+        <!-- A. BUYER / FARMER / ADMIN LOGIN FORM -->
+        <form id="authLoginForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="loginIdentifier" id="loginIdentifierLabel" data-i18n="authEmailOrMobile">Email or Mobile Number *</label>
+            <input type="text" id="loginIdentifier" placeholder="e.g., ananya@example.com or 9823012345" required autocomplete="username">
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword" data-i18n="authPassword">Password *</label>
+            <div class="password-input-wrap">
+              <input type="password" id="loginPassword" placeholder="Enter your password" required autocomplete="current-password">
+              <button type="button" class="toggle-password-btn" data-target="loginPassword" aria-label="Show or hide password">👁️</button>
+            </div>
+          </div>
+
+          <div class="auth-form-aux">
+            <button type="button" class="btn-link-sm" id="forgotPasswordBtn" data-i18n="authForgotPassword">Forgot Password?</button>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="loginSubmitBtn" data-i18n="authLoginBtn">Sign In to FRESHFOOD</button>
+        </form>
+
+        <!-- B. BUYER REGISTRATION FORM -->
+        <form id="buyerRegisterForm" class="auth-form" style="display: none;" novalidate>
+          <div class="form-group">
+            <label for="buyerRegName" data-i18n="authFullName">Full Name *</label>
+            <input type="text" id="buyerRegName" placeholder="e.g., Aarav Deshmukh" required minlength="2">
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="buyerRegEmail" data-i18n="authEmail">Email Address *</label>
+              <input type="email" id="buyerRegEmail" placeholder="e.g., aarav@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="buyerRegMobile" data-i18n="authMobile">Mobile Number *</label>
+              <input type="tel" id="buyerRegMobile" placeholder="e.g., 9823456789" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="buyerRegPassword" data-i18n="authPasswordMin6">Password (min 6 characters) *</label>
+            <div class="password-input-wrap">
+              <input type="password" id="buyerRegPassword" placeholder="Create a strong password" required minlength="6">
+              <button type="button" class="toggle-password-btn" data-target="buyerRegPassword" aria-label="Show or hide password">👁️</button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="buyerRegisterSubmitBtn" data-i18n="authCreateBuyerBtn">Create Buyer Account</button>
+        </form>
+
+        <!-- C. FARMER REGISTRATION FORM -->
+        <form id="farmerRegisterForm" class="auth-form" style="display: none;" novalidate>
+          <div class="auth-info-note" data-i18n="authFarmerPendingNote">
+            ℹ️ New farmer accounts start in <strong>Pending Verification</strong> status until approved by Admin.
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="farmerRegName" data-i18n="authFullName">Full Name *</label>
+              <input type="text" id="farmerRegName" placeholder="e.g., Rajesh Sharma" required minlength="2">
+            </div>
+            <div class="form-group">
+              <label for="farmerRegFarmName" data-i18n="authFarmName">Farm Name *</label>
+              <input type="text" id="farmerRegFarmName" placeholder="e.g., Green Valley Farm" required>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="farmerRegEmail" data-i18n="authEmail">Email Address *</label>
+              <input type="email" id="farmerRegEmail" placeholder="e.g., rajesh@farm.in" required>
+            </div>
+            <div class="form-group">
+              <label for="farmerRegMobile" data-i18n="authMobile">Mobile Number *</label>
+              <input type="tel" id="farmerRegMobile" placeholder="e.g., 9822012345" required>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="farmerRegVillage" data-i18n="authVillage">Village *</label>
+              <input type="text" id="farmerRegVillage" placeholder="e.g., Manchar" required>
+            </div>
+            <div class="form-group">
+              <label for="farmerRegCity" data-i18n="authCity">City / Taluka *</label>
+              <input type="text" id="farmerRegCity" placeholder="e.g., Ambegaon" required>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="farmerRegDistrict" data-i18n="authDistrict">District *</label>
+              <input type="text" id="farmerRegDistrict" placeholder="e.g., Pune" required>
+            </div>
+            <div class="form-group">
+              <label for="farmerRegState" data-i18n="authState">State *</label>
+              <input type="text" id="farmerRegState" placeholder="e.g., Maharashtra" required>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="farmerRegPin" data-i18n="authPincode">6-Digit PIN Code *</label>
+              <input type="text" id="farmerRegPin" placeholder="e.g., 410503" pattern="[0-9]{6}" required>
+            </div>
+            <div class="form-group">
+              <label for="farmerRegPassword" data-i18n="authPasswordMin6">Password (min 6 characters) *</label>
+              <div class="password-input-wrap">
+                <input type="password" id="farmerRegPassword" placeholder="Min 6 characters" required minlength="6">
+                <button type="button" class="toggle-password-btn" data-target="farmerRegPassword" aria-label="Show or hide password">👁️</button>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="farmerRegDesc" data-i18n="authFarmDesc">Farm Description *</label>
+            <textarea id="farmerRegDesc" rows="2" placeholder="Describe your crops, irrigation, and farming practices..." required minlength="5"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="farmerRegisterSubmitBtn" data-i18n="authCreateFarmerBtn">Register Farmer Account</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- AUTHENTICATED APPLICATION SHELL                                           -->
+  <!-- ========================================================================= -->
+  <div id="appMainShell" style="display: none;">
+
+  <!-- Top Announcement Bar with Language Selector -->
+  <div class="announcement-bar">
+    <div class="container announcement-content">
+      <span id="announcementText" data-i18n="announcement">🌱 Direct From Indian Farmers • Fruits & Vegetables Marketplace • Zero Middlemen Commission</span>
+      
+      <div class="announcement-controls">
+        <!-- Language Selector -->
+        <div class="lang-selector-wrap">
+          <span class="lang-icon">🌐</span>
+          <select id="langSelector" class="lang-dropdown" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="hi">हिंदी (Hindi)</option>
+            <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="mr">मराठी (Marathi)</option>
+          </select>
+        </div>
+
+        <!-- User Badge -->
+        <div class="role-indicator-badge" id="currentRoleBadgeWrap">
+          <span id="currentRoleBadge">👤 Buyer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <header class="main-header" id="navbar">
+    <div class="container nav-container">
+      
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" id="brandLogo">
+        <div class="logo-icon-wrap">
+          <svg class="logo-leaf-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 3C9 3 4 10 4 19C4 27 10 33 18 33C26 33 32 27 32 19C32 10 27 3 18 3Z" fill="#1b4332"/>
+            <path d="M18 5C24.5 5.8 29.5 11.5 29.5 19C29.5 25.2 24.5 30.5 18 31V5Z" fill="#52b788"/>
+            <path d="M18 10C18 10 13 16 13 22C13 25.3 15.2 28 18 28C20.8 28 23 25.3 23 22C23 16 18 10 18 10Z" fill="#d8f3dc"/>
+            <circle cx="18" cy="18" r="2.5" fill="#fcfbfa"/>
+          </svg>
+        </div>
+        <div class="logo-text-group">
+          <span class="brand-title">FRESH<span class="brand-accent">FOOD</span></span>
+          <span class="brand-tagline" data-i18n="brandTagline">From Local Farms to Your Doorstep</span>
+        </div>
+      </a>
+
+      <!-- Search Bar in Header -->
+      <div class="nav-search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="globalSearchInput" placeholder="Search fresh fruits, vegetables, farmer..." autocomplete="off">
+        <button id="clearSearchBtn" class="clear-search-btn" title="Clear search" style="display:none;">&times;</button>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active" data-target="home" data-i18n="navHome">Home</a>
+        <a href="#products" class="nav-link" data-target="products" id="marketplaceNav" data-i18n="navMarketplace">Marketplace</a>
+        <a href="#my-orders" class="nav-link buyer-only-nav" data-target="my-orders" id="buyerOrdersNav" style="display:none;" data-i18n="navBuyerOrders">My Orders</a>
+        <a href="#farmer-section" class="nav-link farmer-link" data-target="farmer-section" id="farmerPortalNav" style="display:none;">
+          <span class="pulse-dot"></span> <span data-i18n="navFarmerPortal">Farmer Dashboard</span>
+        </a>
+        <a href="#admin-section" class="nav-link admin-only-nav" data-target="admin-section" id="adminPortalNav" style="display:none;" data-i18n="navAdminPortal">Admin Dashboard</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Install App Button (shown when browser supports PWA install) -->
+        <button class="btn btn-outline-sm" id="installAppBtn" style="display:none;" title="Install FRESHFOOD App">
+          📲 Install App
+        </button>
+
+        <!-- Cart Toggle Button (For Buyers) -->
+        <button class="cart-btn" id="openCartBtn" aria-label="View Shopping Basket">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </button>
+
+        <!-- Visible Logout Button -->
+        <button class="login-btn" id="switchRoleHeaderBtn">
+          <span>🚪</span>
+          <span id="roleButtonLabel" data-i18n="navLogout">Logout</span>
+        </button>
+
+        <!-- Mobile Menu Hamburger -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Strict Limits Banner -->
+  <div class="strict-limit-strip">
+    <div class="container limit-strip-flex">
+      <span>🍎 <strong>Fruits & Vegetables Only</strong>: Direct harvest from local Indian farms</span>
+      <span class="limit-badge-box">⚠️ <strong data-i18n="strictLimitNotice">Strict Limit: Maximum 5 units allowed per product.</strong></span>
+    </div>
+  </div>
+
+  <!-- Main Content Wrapper -->
+  <main>
+    
+    <!-- 1. HOMEPAGE / HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        
+        <div class="hero-text-content">
+          <div class="hero-badge">
+            <span class="badge-icon">🌿</span> <span data-i18n="heroTag">Direct From Farm to Table</span>
+          </div>
+          <h1 class="hero-title">
+            <span data-i18n="heroTitlePart1">Fresh From Farms,</span> <br>
+            <span class="gradient-text" data-i18n="heroTitlePart2">Direct To Your Home</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            FRESHFOOD connects local Indian farmers directly with conscious families. Fresh fruits and vegetables at fair prices with zero broker commissions.
+          </p>
+
+          <!-- Hero Action CTAs -->
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary" id="exploreProductsBtn">
+              <span data-i18n="heroExploreBtn">Explore Fresh Produce</span>
+              <svg viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+              </svg>
+            </a>
+            <button class="btn btn-secondary" id="heroFarmerActionBtn">
+              <span data-i18n="heroFarmerBtn">🌾 Farmer Portal / Sell Produce</span>
+            </button>
+          </div>
+
+          <!-- Hero Impact Stats -->
+          <div class="hero-stats-row">
+            <div class="stat-item">
+              <span class="stat-number" id="statProductsCount">25</span>
+              <span class="stat-label" data-i18n="statHarvests">Catalog Items</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" id="statFarmersCount">12</span>
+              <span class="stat-label" data-i18n="statFarmers">Listed Farms</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">Direct</span>
+              <span class="stat-label" data-i18n="statMiddlemen">Farmer Pricing</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">Slots</span>
+              <span class="stat-label" data-i18n="statHarvestToDoor">Scheduled Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80" alt="Fresh Fruits and Vegetables on FRESHFOOD" class="hero-main-img">
+            <div class="floating-farm-card farm-badge-left">
+              <div class="card-icon">👩‍🌾</div>
+              <div>
+                <strong>Direct Farmer Pricing</strong>
+                <p>Transparent prices set by growers in ₹</p>
+              </div>
+            </div>
+            <div class="floating-farm-card farm-badge-right">
+              <div class="card-icon">✅</div>
+              <div>
+                <strong>Strict Fruits & Veggies Only</strong>
+                <p>Max 5 units/product guarantee</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. BUYER MARKETPLACE (FRUITS & VEGETABLES ONLY) -->
+    <section class="marketplace-section" id="products">
+      <div class="container">
+        
+        <div class="section-header center">
+          <span class="section-tag">INDIAN FARM-TO-TABLE MARKETPLACE</span>
+          <h2 class="section-heading">Fresh Fruits & Vegetables (ताज़ा फल व सब्ज़ियाँ)</h2>
+          <p class="section-desc">Browse fresh fruits and vegetables priced in Indian Rupees (₹). Direct harvest from local farmers.</p>
+        </div>
+
+        <!-- Marketplace Control Bar (Categories, Search, Sort) -->
+        <div class="marketplace-controls">
+          
+          <!-- Category Pills (Strictly Fruits & Vegetables Only) -->
+          <div class="category-tabs" id="categoryTabs">
+            <button class="cat-pill active" data-category="All">
+              <span class="cat-emoji">🧺</span> <span data-i18n="catAll">All Fresh Produce</span>
+            </button>
+            <button class="cat-pill" data-category="Fruits">
+              <span class="cat-emoji">🍎</span> <span data-i18n="catFruits">Fresh Fruits</span>
+            </button>
+            <button class="cat-pill" data-category="Vegetables">
+              <span class="cat-emoji">🥬</span> <span data-i18n="catVegetables">Green Vegetables</span>
+            </button>
+          </div>
+
+          <!-- Secondary Filters Row -->
+          <div class="filter-sort-row">
+            <div class="filter-count" id="productCountLabel">
+              <span data-i18n="showingItems">Showing</span> <strong id="visibleCount">0</strong> <span data-i18n="organicItems">fresh farm items</span>
+            </div>
+
+            <div class="limit-reminder-badge">
+              <span>⚡ Max 5 units allowed per item</span>
+            </div>
+            
+            <div class="sort-wrapper">
+              <label for="sortSelector" class="sort-label" data-i18n="sortLabel">Sort by:</label>
+              <select id="sortSelector" class="sort-dropdown">
+                <option value="default" data-i18n="sortRecommended">Recommended</option>
+                <option value="price-low" data-i18n="sortPriceLow">Price: Low to High (₹)</option>
+                <option value="price-high" data-i18n="sortPriceHigh">Price: High to Low (₹)</option>
+                <option value="name" data-i18n="sortName">Product Name (A-Z)</option>
+              </select>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Main Products Grid -->
+        <div class="products-grid" id="allProductsGrid">
+          <div class="loading-spinner-wrap">
+            <div class="spinner"></div>
+            <p>Fetching farm catalog in Indian Rupees (₹)...</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. BUYER ORDERS SECTION (PAST ORDERS TRACKING) -->
+    <section class="buyer-orders-section" id="my-orders" style="display: none;">
+      <div class="container">
+        <div class="section-header between">
+          <div>
+            <span class="section-tag">CUSTOMER ORDERS</span>
+            <h2 class="section-heading" data-i18n="myOrdersTitle">My Previous Farm Orders</h2>
+            <p class="section-desc">Track status of your orders placed with local farmers.</p>
+          </div>
+          <button class="btn btn-outline-sm" id="refreshBuyerOrdersBtn">🔄 Refresh Status</button>
+        </div>
+
+        <div class="orders-list-container" id="buyerOrdersList">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FARMER DASHBOARD (PROFILE, CRUD, STATS, ORDERS, WEATHER, MANDI RATES) -->
+    <section class="farmer-section" id="farmer-section">
+      <div class="container">
+        
+        <!-- Pending Verification Notice -->
+        <div class="farmer-pending-banner" id="farmerPendingBanner" style="display: none;">
+          <div class="pending-banner-icon">⏳</div>
+          <div>
+            <strong data-i18n="farmerPendingTitle">Account Status: Pending Verification</strong>
+            <p data-i18n="farmerPendingDesc">Your farmer registration is awaiting Admin approval. You can review weather and mandi rates, but publishing products and accepting orders are disabled until verified.</p>
+          </div>
+        </div>
+
+        <!-- Farmer Banner -->
+        <div class="farmer-hero-banner">
+          <div class="farmer-banner-text">
+            <span class="badge-farmer" data-i18n="farmerControlCenter">🌾 FARMER CONTROL CENTER</span>
+            <h2 data-i18n="farmerDashHeading">Grow Your Farm Earnings with FRESHFOOD</h2>
+            <p data-i18n="farmerDashSub">Sell directly to families, track current orders, monitor mandi reference rates, and plan harvests with accurate weather.</p>
+          </div>
+          <div class="farmer-banner-actions">
+            <button class="btn btn-primary" id="openAddProductModalBtn">
+              <svg viewBox="0 0 20 20" fill="currentColor" class="btn-icon">
+                <path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/>
+              </svg>
+              <span data-i18n="listNewProductBtn">+ List New Farm Produce</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Farmer Quick Stats -->
+        <div class="farmer-stats-grid">
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-green">📦</div>
+            <div>
+              <div class="stat-val" id="farmerStatTotalProducts">0</div>
+              <div class="stat-name" data-i18n="statListedProducts">Listed Crops</div>
+            </div>
+          </div>
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-mint">🚜</div>
+            <div>
+              <div class="stat-val" id="farmerStatTotalInventory">0 units</div>
+              <div class="stat-name" data-i18n="statAvailableStock">Total Available Stock</div>
+            </div>
+          </div>
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-cream">📋</div>
+            <div>
+              <div class="stat-val" id="farmerStatOrdersCount">0</div>
+              <div class="stat-name" data-i18n="statOrdersReceived">Orders Received</div>
+            </div>
+          </div>
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-accent">💰</div>
+            <div>
+              <div class="stat-val" id="farmerStatSalesRevenue">₹0.00</div>
+              <div class="stat-name" data-i18n="statTotalRevenue">Total Sales Revenue</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Farmer Functional Tabs Navigation -->
+        <div class="farmer-tabs-header">
+          <button class="farmer-tab-btn active" data-tab="tab-inventory" data-i18n="tabProducts">Produce & Inventory</button>
+          <button class="farmer-tab-btn" data-tab="tab-orders" data-i18n="tabOrders">Customer Orders</button>
+          <button class="farmer-tab-btn" data-tab="tab-weather" data-i18n="tabWeather">Live Farm Weather</button>
+          <button class="farmer-tab-btn" data-tab="tab-mandi" data-i18n="tabMandiPrices">Mandi Market Rates</button>
+          <button class="farmer-tab-btn" data-tab="tab-profile" data-i18n="tabProfile">Farmer Profile</button>
+        </div>
+
+        <!-- TAB 1: INVENTORY MANAGEMENT TABLE -->
+        <div class="farmer-tab-pane active" id="tab-inventory">
+          <div class="farmer-inventory-box">
+            <div class="inventory-box-header">
+              <div>
+                <h3 data-i18n="manageInventoryTitle">Manage Your Listed Fruits & Vegetables</h3>
+                <p>Only Fruits & Vegetables permitted. Edit pricing in ₹, adjust stock levels, or remove listings.</p>
+              </div>
+              <div class="inventory-header-actions">
+                <button class="btn btn-outline-sm" id="refreshFarmerProductsBtn" data-i18n="refreshInventoryBtn">
+                  🔄 Refresh Stock
+                </button>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="farmer-table" id="farmerInventoryTable">
+                <thead>
+                  <tr>
+                    <th data-i18n="tableColProduct">Produce</th>
+                    <th data-i18n="tableColCategory">Category</th>
+                    <th data-i18n="tableColPrice">Price (₹)</th>
+                    <th data-i18n="tableColStock">Available Stock</th>
+                    <th data-i18n="tableColLocation">Farm Origin</th>
+                    <th data-i18n="tableColStatus">Status</th>
+                    <th data-i18n="tableColActions">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="farmerTableBody">
+                  <tr>
+                    <td colspan="7" class="text-center py-4">Loading your farm produce...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: FARMER ORDERS MANAGEMENT -->
+        <div class="farmer-tab-pane" id="tab-orders">
+          <div class="farmer-inventory-box">
+            <div class="inventory-box-header">
+              <div>
+                <h3 data-i18n="farmerOrdersTitle">Customer Orders Received</h3>
+                <p>View customer delivery address, items, and update fulfilment status in real time.</p>
+              </div>
+              <button class="btn btn-outline-sm" id="refreshFarmerOrdersBtn">🔄 Refresh Orders</button>
+            </div>
+
+            <div class="orders-table-container" id="farmerOrdersTableContainer">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: LIVE WEATHER & 5-DAY AGRICULTURAL FORECAST -->
+        <div class="farmer-tab-pane" id="tab-weather">
+          <div class="weather-dashboard-card">
+            <div class="weather-header">
+              <div>
+                <h3 data-i18n="weatherTitle">Live Farm Weather & 5-Day Agricultural Forecast</h3>
+                <p data-i18n="weatherSub">Powered by Open-Meteo real meteorological station models. Plan harvesting, irrigation, and pest management safely.</p>
+              </div>
+            </div>
+
+            <!-- Location Search Bar -->
+            <div class="weather-search-bar">
+              <div class="weather-input-wrap">
+                <span class="input-icon">📍</span>
+                <input type="text" id="weatherLocationInput" placeholder="Enter Village, City or District (e.g., Pune, Nashik, Shimla...)" value="Pune">
+              </div>
+              <button class="btn btn-primary" id="getWeatherBtn" data-i18n="checkWeatherBtn">Get Live Weather</button>
+              <button class="btn btn-secondary" id="detectLocationBtn" data-i18n="detectLocationBtn">📍 Use My Location</button>
+            </div>
+
+            <!-- Weather Display Area -->
+            <div id="weatherContentArea" class="weather-content-area">
+              <!-- Rendered dynamically via JS with real Open-Meteo data -->
+              <div class="weather-loading">
+                <div class="spinner"></div>
+                <p>Fetching satellite weather models for your farm location...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: MANDI REFERENCE BENCHMARK PRICES -->
+        <div class="farmer-tab-pane" id="tab-mandi">
+          <div class="mandi-dashboard-card">
+            <div class="mandi-header">
+              <div>
+                <h3 data-i18n="mandiTitle">APMC Mandi Reference Benchmark Prices (₹)</h3>
+                <p data-i18n="mandiSub">Compare indicative wholesale market benchmarks across major Indian APMCs to price your farm harvest with fair margins.</p>
+              </div>
+            </div>
+
+            <!-- Honest Indicative Notice -->
+            <div class="mandi-notice-box" id="mandiNoticeBox">
+              <span id="mandiNoticeText" data-i18n="mandiDisclaimer">
+                ⚠️ Indicative Mandi Benchmark (Sample Data): These reference market prices represent sample wholesale modal rates across major Indian APMCs. They are provided as an illustrative benchmark, not a live market feed.
+              </span>
+            </div>
+
+            <div class="table-responsive">
+              <table class="farmer-table mandi-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="mandiColCommodity">Commodity</th>
+                    <th data-i18n="mandiColMarket">APMC Mandi</th>
+                    <th data-i18n="mandiColModalPrice">Mandi Modal Price (₹)</th>
+                    <th data-i18n="mandiColMinMax">Min - Max (₹)</th>
+                    <th data-i18n="mandiColYourPrice">Your Price vs Mandi</th>
+                    <th data-i18n="mandiColUpdated">Reference Note</th>
+                  </tr>
+                </thead>
+                <tbody id="mandiPriceTableBody">
+                  <!-- Populated dynamically via JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: FARMER PROFILE -->
+        <div class="farmer-tab-pane" id="tab-profile">
+          <div class="farmer-profile-card">
+            <div class="profile-header">
+              <div class="profile-avatar">👨‍🌾</div>
+              <div>
+                <h3 data-i18n="farmerProfileTitle">Your Agricultural Profile</h3>
+                <p>Keep your farm details, village origin, and contact information up-to-date for your buyers.</p>
+              </div>
+            </div>
+
+            <form id="farmerProfileForm" class="farmer-form">
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="profFarmerName" data-i18n="farmerName">Farmer Full Name *</label>
+                  <input type="text" id="profFarmerName" required>
+                </div>
+                <div class="form-group col-half">
+                  <label for="profFarmName" data-i18n="farmName">Farm / Orchard Name *</label>
+                  <input type="text" id="profFarmName" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="profVillage" data-i18n="village">Village / Town *</label>
+                  <input type="text" id="profVillage" required>
+                </div>
+                <div class="form-group col-half">
+                  <label for="profCity" data-i18n="cityDistrict">City / District *</label>
+                  <input type="text" id="profCity" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="profState" data-i18n="state">State *</label>
+                  <input type="text" id="profState" required>
+                </div>
+                <div class="form-group col-half">
+                  <label for="profPin" data-i18n="pincode">PIN Code *</label>
+                  <input type="text" id="profPin" pattern="[0-9]{6}" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="profContact" data-i18n="contactPhone">Contact Mobile (10 digits) *</label>
+                  <input type="tel" id="profContact" required>
+                </div>
+                <div class="form-group col-half">
+                  <label for="profEmail" data-i18n="contactEmail">Email Address</label>
+                  <input type="email" id="profEmail">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="profLocation" data-i18n="farmLocationDesc">Exact Farm Location / Coordinates *</label>
+                <textarea id="profLocation" rows="2" required></textarea>
+              </div>
+
+              <div class="modal-form-actions">
+                <button type="submit" class="btn btn-primary" id="saveProfileBtn" data-i18n="updateProfileBtn">
+                  Update Farmer Profile
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section class="about-section" id="about">
+      <div class="container about-container">
+        <div class="about-visual">
+          <img src="https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=900&q=80" alt="Indian Farmer holding fresh harvest" class="about-img-main">
+          <div class="about-stat-floater">
+            <h4>100%</h4>
+            <p>Direct Farmer-to-Consumer Transparency</p>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag">OUR MISSION & STORY</span>
+          <h2 class="section-heading">Rooted in Dignity, Harvested with Care</h2>
+          <p class="about-lead">
+            <strong>FRESHFOOD</strong> is an Indian farm-to-customer marketplace where farmers list fresh fruits and vegetables directly for customers at transparent prices in Indian Rupees (₹).
+          </p>
+          <p>
+            By focusing strictly on seasonal fruits and vegetables, FRESHFOOD connects local growers and households through simple, transparent ordering.
+          </p>
+          
+          <div class="about-features-list">
+            <div class="about-feature">
+              <div class="feature-icon">🌱</div>
+              <div>
+                <strong>Fruits & Vegetables Only</strong>
+                <p>Dedicated marketplace focused strictly on fresh farm fruits and vegetables.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">🤝</div>
+              <div>
+                <strong>Dignity & Fair Indian Rupee Pricing</strong>
+                <p>Farmers set their own prices based on their harvest and local market benchmarks.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">⚖️</div>
+              <div>
+                <strong>Fair Allocation: Max 5 Units Per Product</strong>
+                <p>Ensures fair access to fresh harvests for all families.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ADMIN DASHBOARD SECTION (FOR AUTHENTICATED ADMIN) -->
+    <section class="admin-section" id="admin-section" style="display: none;">
+      <div class="container">
+        <div class="farmer-hero-banner">
+          <div class="farmer-banner-text">
+            <span class="badge-farmer" data-i18n="adminControlCenter">🛡️ ADMIN CONTROL CENTER</span>
+            <h2 data-i18n="adminDashHeading">FRESHFOOD Platform Overview</h2>
+            <p data-i18n="adminDashSub">Authenticated administrator session active. Full farmer verification and order oversight controls will be expanded in the next stage.</p>
+          </div>
+        </div>
+        <div class="farmer-stats-grid">
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-green">📦</div>
+            <div>
+              <div class="stat-val" id="adminStatProducts">0</div>
+              <div class="stat-name" data-i18n="adminTotalProducts">Total Products</div>
+            </div>
+          </div>
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-amber">👨‍🌾</div>
+            <div>
+              <div class="stat-val" id="adminStatFarmers">0</div>
+              <div class="stat-name" data-i18n="adminTotalFarmers">Catalog Farmers</div>
+            </div>
+          </div>
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-blue">🛒</div>
+            <div>
+              <div class="stat-val" id="adminStatOrders">0</div>
+              <div class="stat-name" data-i18n="adminTotalOrders">Total Orders</div>
+            </div>
+          </div>
+          <div class="farmer-stat-card">
+            <div class="stat-icon-wrap bg-purple">₹</div>
+            <div>
+              <div class="stat-val" id="adminStatRevenue">₹0.00</div>
+              <div class="stat-name" data-i18n="adminRevenue">Marketplace Revenue</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      <div class="footer-col brand-col">
+        <a href="#home" class="brand-logo footer-logo">
+          <div class="logo-icon-wrap">
+            <svg class="logo-leaf-svg" viewBox="0 0 36 36" fill="none">
+              <path d="M18 3C9 3 4 10 4 19C4 27 10 33 18 33C26 33 32 27 32 19C32 10 27 3 18 3Z" fill="#52b788"/>
+              <path d="M18 10C18 10 13 16 13 22C13 25.3 15.2 28 18 28C20.8 28 23 25.3 23 22C23 16 18 10 18 10Z" fill="#d8f3dc"/>
+            </svg>
+          </div>
+          <span class="brand-title">NATURE<span class="brand-accent">FOODS</span></span>
+        </a>
+        <p class="footer-tagline" data-i18n="footerAbout">
+          Empowering Indian organic farmers and delivering farm-fresh, chemical-free nutrition straight to your doorstep without middlemen.
+        </p>
+        <div class="social-tags">
+          <span class="pill-tag">#EatOrganicIndia</span>
+          <span class="pill-tag">#KisanSamman</span>
+          <span class="pill-tag">#ZeroMiddlemen</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Fruits & Vegetables</h4>
+        <ul class="footer-links">
+          <li><a href="#products" data-cat="Fruits">Fresh Seasonal Fruits</a></li>
+          <li><a href="#products" data-cat="Vegetables">Green Vegetables</a></li>
+          <li><a href="#products">All Farm Harvests</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Farmer Services</h4>
+        <ul class="footer-links">
+          <li><a href="#farmer-section" class="switchToFarmerLink">Farmer Dashboard</a></li>
+          <li><a href="#farmer-section" class="switchToFarmerLink">Live Weather Forecast</a></li>
+          <li><a href="#farmer-section" class="switchToFarmerLink">APMC Mandi Reference Rates</a></li>
+          <li><a href="#farmer-section" class="switchToFarmerLink">Order Fulfilment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Language & Support</h4>
+        <ul class="footer-links">
+          <li><a href="javascript:void(0)" onclick="window.naturefoods.setLanguage('en')">English</a></li>
+          <li><a href="javascript:void(0)" onclick="window.naturefoods.setLanguage('hi')">हिंदी (Hindi)</a></li>
+          <li><a href="javascript:void(0)" onclick="window.naturefoods.setLanguage('pa')">ਪੰਜਾਬੀ (Punjabi)</a></li>
+          <li><a href="javascript:void(0)" onclick="window.naturefoods.setLanguage('mr')">मराठी (Marathi)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p data-i18n="footerRights">© 2026 FRESHFOOD AgriTech Platform. Built for Indian Farmer Dignity & Customer Health.</p>
+        <p class="footer-disclaimer">Zero Middlemen Guarantee • 100% Indian Farm Harvests in ₹</p>
+      </div>
+    </div>
+  </footer>
+  </div><!-- End #appMainShell -->
+
+  <!-- ========================================================================= -->
+  <!-- MODALS & DRAWERS -->
+  <!-- ========================================================================= -->
+
+  <!-- 2. SHOPPING BASKET DRAWER (WITH STRICT 5-UNIT LIMIT) -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Basket">
+    <div class="cart-header">
+      <div class="cart-header-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+        <h3 data-i18n="farmBasket">Your Farm Basket</h3>
+        <span class="cart-item-count" id="cartDrawerBadge">0 items</span>
+      </div>
+      <button class="close-modal-btn" id="closeCartBtn" aria-label="Close basket">&times;</button>
+    </div>
+
+    <!-- Free Delivery Progress Bar (Threshold: ₹499) -->
+    <div class="cart-delivery-tip" id="cartDeliveryTip">
+      <div class="tip-bar-container">
+        <div class="tip-bar-fill" id="deliveryBarFill" style="width: 0%"></div>
+      </div>
+      <span id="deliveryText">Add ₹499.00 more for Free Direct Farm Delivery!</span>
+    </div>
+
+    <!-- Strict Limit Alert in Basket -->
+    <div class="cart-limit-notice">
+      <span>⚖️ <strong>Strict Limit</strong>: Maximum 5 units allowed per product.</span>
+    </div>
+
+    <!-- Cart Item List -->
+    <div class="cart-body" id="cartItemsContainer">
+      <!-- Rendered via JS -->
+    </div>
+
+    <!-- Cart Footer & Checkout -->
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-lines">
+        <div class="summary-line">
+          <span data-i18n="produceSubtotal">Produce Subtotal:</span>
+          <span id="cartSubtotal">₹0.00</span>
+        </div>
+        <div class="summary-line">
+          <span data-i18n="deliveryFee">Farm Delivery Charge:</span>
+          <span id="cartDeliveryFee">₹40.00</span>
+        </div>
+        <div class="summary-line total-line">
+          <span data-i18n="totalPayable">Total Payable:</span>
+          <span id="cartTotal">₹0.00</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-block checkout-btn" id="proceedCheckoutBtn" data-i18n="proceedCheckout">
+        Proceed to Order Details →
+      </button>
+      <button class="btn btn-link btn-block" id="clearCartBtn" data-i18n="clearBasket">Clear Basket</button>
+    </div>
+  </aside>
+
+  <!-- 3. PRODUCT DETAIL MODAL -->
+  <div class="modal-backdrop" id="productDetailModal">
+    <div class="modal-card modal-lg">
+      <button class="close-modal-btn" id="closeDetailModalBtn">&times;</button>
+      <div class="detail-modal-layout" id="productDetailContent">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. ADD / EDIT FARMER PRODUCT MODAL (STRICTLY FRUITS & VEGETABLES ONLY) -->
+  <div class="modal-backdrop" id="farmerProductModal">
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <h3 id="farmerModalTitle" data-i18n="modalAddTitle">🌾 List New Fruit or Vegetable</h3>
+        <button class="close-modal-btn" id="closeFarmerModalBtn">&times;</button>
+      </div>
+
+      <form id="farmerProductForm" class="farmer-form" novalidate>
+        <input type="hidden" id="editProductId" value="">
+
+        <div class="form-group">
+          <label for="prodName" data-i18n="prodNameLabel">Produce Name *</label>
+          <input type="text" id="prodName" placeholder="e.g., Farm-Fresh Desi Tomatoes" required minlength="2">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group col-half">
+            <label for="prodCategory" data-i18n="prodCatLabel">Category * (Strictly Fruits or Vegetables)</label>
+            <select id="prodCategory" required>
+              <option value="">Select Category...</option>
+              <option value="Vegetables">Vegetables (सब्जियाँ)</option>
+              <option value="Fruits">Fruits (फल)</option>
+            </select>
+          </div>
+
+          <div class="form-group col-half">
+            <label for="prodPrice" data-i18n="prodPriceLabel">Price in ₹ (INR) *</label>
+            <input type="number" id="prodPrice" step="0.50" min="1" placeholder="e.g., 40.00" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group col-half">
+            <label for="prodUnit" data-i18n="prodUnitLabel">Selling Unit *</label>
+            <input type="text" id="prodUnit" placeholder="e.g., kg, dozen, bunch, piece, box" required value="kg">
+          </div>
+
+          <div class="form-group col-half">
+            <label for="prodQuantity" data-i18n="prodStockLabel">Available Stock Quantity *</label>
+            <input type="number" id="prodQuantity" min="0" placeholder="e.g., 100" required value="100">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group col-half">
+            <label for="prodHarvestDate" data-i18n="prodHarvestLabel">Harvest Date / Freshness *</label>
+            <input type="text" id="prodHarvestDate" placeholder="e.g., Harvested Today Early Morning" required value="Harvested Today Early Morning">
+          </div>
+
+          <div class="form-group col-half">
+            <label for="prodLocation">Farm Origin Location *</label>
+            <input type="text" id="prodLocation" placeholder="e.g., Green Valley Bio Farms, Pune, Maharashtra" required value="Green Valley Bio Farms, Pune, Maharashtra">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="prodImage" data-i18n="prodImgLabel">Product Image URL</label>
+          <input type="url" id="prodImage" placeholder="https://images.unsplash.com/...">
+          <span class="form-hint">Or click quick sample photo presets below:</span>
+          <div class="quick-preset-chips" id="imagePresets">
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=80">🍅 Tomatoes</button>
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=800&q=80">🥬 Spinach (Palak)</button>
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=800&q=80">🧅 Onions</button>
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=800&q=80">🍎 Apples</button>
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=800&q=80">🥭 Mangoes</button>
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=800&q=80">🍊 Oranges</button>
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=800&q=80">🍓 Strawberries</button>
+            <button type="button" class="preset-chip" data-img="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=800&q=80">🍌 Bananas</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="prodDescription" data-i18n="prodDescLabel">Cultivation & Harvest Notes *</label>
+          <textarea id="prodDescription" rows="3" placeholder="Describe natural compost, zero synthetic pesticides, water source..." required minlength="5"></textarea>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label class="custom-checkbox">
+            <input type="checkbox" id="prodFeatured">
+            <span class="checkbox-box"></span>
+            <span data-i18n="featureOnHome">Feature on Homepage Seasonal Highlights</span>
+          </label>
+        </div>
+
+        <div class="modal-form-actions">
+          <button type="button" class="btn btn-secondary" id="cancelFarmerModalBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="saveProductBtn">
+            <span id="saveBtnText" data-i18n="saveProductBtn">Save & List Produce</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 5. BUYER CHECKOUT MODAL (COLLECTING INDIAN LOCATION & PIN) -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-card modal-md">
+      <div class="modal-header">
+        <h3 data-i18n="checkoutTitle">🌱 Direct Farm Order Checkout</h3>
+        <button class="close-modal-btn" id="closeCheckoutModalBtn">&times;</button>
+      </div>
+
+      <!-- Pre-confirmation summary breakdown -->
+      <div class="checkout-pre-summary">
+        <div class="checkout-summary-bar">
+          <span data-i18n="checkoutSummaryLabel">Total Payable to Farmers:</span>
+          <strong id="checkoutSummaryTotal">₹0.00</strong>
+        </div>
+        <div id="checkoutItemsPreview" class="checkout-items-preview">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+
+      <form id="checkoutForm" class="farmer-form">
+        <div class="form-group">
+          <label for="custName" data-i18n="custNameLabel">Full Name *</label>
+          <input type="text" id="custName" placeholder="e.g., Aarav Deshmukh" required value="Aarav Deshmukh">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group col-half">
+            <label for="custPhone" data-i18n="custPhoneLabel">Mobile Number (10 digits) *</label>
+            <input type="tel" id="custPhone" placeholder="e.g., 9823456789" required value="9823456789">
+          </div>
+          <div class="form-group col-half">
+            <label for="custSlot" data-i18n="custSlotLabel">Preferred Delivery Slot</label>
+            <select id="custSlot">
+              <option>Morning (7:00 AM - 10:00 AM)</option>
+              <option>Afternoon (1:00 PM - 4:00 PM)</option>
+              <option>Evening (5:00 PM - 8:00 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="custAddress" data-i18n="custAddressLabel">Delivery Street Address *</label>
+          <textarea id="custAddress" rows="2" placeholder="Flat/House number, building, street..." required>Flat 402, Shivneri Residency, Baner Road</textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group col-half">
+            <label for="custVillageCity" data-i18n="custVillageCityLabel">Village / City *</label>
+            <input type="text" id="custVillageCity" placeholder="e.g., Pune" required value="Pune">
+          </div>
+          <div class="form-group col-half">
+            <label for="custState" data-i18n="custStateLabel">State *</label>
+            <input type="text" id="custState" placeholder="e.g., Maharashtra" required value="Maharashtra">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="custPin" data-i18n="custPinLabel">PIN Code *</label>
+          <input type="text" id="custPin" placeholder="e.g., 411045" pattern="[0-9]{6}" required value="411045">
+        </div>
+
+        <div class="form-group">
+          <label data-i18n="payMethodLabel">Payment Method</label>
+          <div class="payment-method-selector">
+            <label class="radio-card active">
+              <input type="radio" name="payMethod" value="Cash on Delivery" checked>
+              <span class="pay-title" data-i18n="payCodTitle">💵 Cash on Delivery (Simulated)</span>
+              <span class="pay-sub" data-i18n="payCodSub">Pay in cash or UPI when fresh harvest arrives at your door</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="modal-form-actions">
+          <button type="button" class="btn btn-secondary" id="cancelCheckoutBtn">Back to Basket</button>
+          <button type="submit" class="btn btn-primary" id="confirmOrderBtn" data-i18n="confirmOrderBtn">
+            Confirm & Place Farm Order
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6. ORDER CONFIRMATION MODAL -->
+  <div class="modal-backdrop" id="orderSuccessModal">
+    <div class="modal-card modal-sm text-center">
+      <div class="success-icon-animated">🎉</div>
+      <h3 class="success-title" data-i18n="orderSuccessTitle">Order Placed Successfully!</h3>
+      <p class="success-order-id"><span data-i18n="orderIdLabel">Order ID:</span> <span id="confirmedOrderId">NF-ORD-123456</span></p>
+      <div class="success-desc">
+        <p data-i18n="orderSuccessDesc">Your order has been transmitted directly to our partner farmers. Produce will be harvested fresh according to your schedule.</p>
+      </div>
+      <div class="success-badges">
+        <span class="pill-tag">🚜 100% Direct Indian Farmer Benefit</span>
+        <span class="pill-tag">🌱 Zero Broker Fees</span>
+      </div>
+      <button class="btn btn-primary btn-block mt-4" id="closeSuccessModalBtn" data-i18n="continueShopping">
+        Continue Shopping on FRESHFOOD
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Multi-Language Translations Engine -->
+  <script src="js/translations.js"></script>
+  <!-- Application Core Logic -->
+  <script src="js/app.js"></script>
+</body>
+</html>
